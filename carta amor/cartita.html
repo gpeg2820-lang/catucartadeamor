@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuestra Cartita 💌</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fce4ec;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+    .lock-screen, .content {
+      text-align: center;
+    }
+    .lock {
+      background: #f8bbd0;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    input {
+      padding: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-align: center;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background: #e91e63;
+      color: white;
+      cursor: pointer;
+    }
+    .content {
+      display: none;
+      padding: 20px;
+      max-width: 800px;
+    }
+    h1 {
+      color: #ad1457;
+    }
+    p {
+      font-size: 18px;
+      color: #4a148c;
+    }
+    .gallery {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Pantalla de candado -->
+  <div class="lock-screen" id="lockScreen">
+    <div class="lock">
+      <h2>🔒 Ingresa nuestra fecha especial</h2>
+      <input type="password" id="code" placeholder="ddmmaaa">
+      <br>
+      <button onclick="unlock()">Desbloquear</button>
+    </div>
+  </div>
+
+  <!-- Contenido oculto -->
+  <div class="content" id="content">
+    <h1>💖 Felices 3 Meses Cariño 💖</h1>
+    <p>
+      <!-- Aquí escribes tu cartita -->
+      Mi amor, gracias por estos momentos tan lindos que compartimos.  
+      Eres mi todo y siempre lo serás. Me enamore de ti sin saber que lo haria, me atrapaste por tu manera se ser,
+      por que me gustas asi, por cada detalle,cada beso,cada abrazo,cada sonrisa,cada mirada,cada caricia,cada palabra.
+     por que cada que me tomas la mano me emociono como la primera vez, por que siempre estas cuando te necesito, por que 
+    siempre me haces feliz en mis malos momentos, por que simplemente tu presencia me llena de paz. Gracias por el amor 
+     tan lleno y completo que me regalas todos los dias, y yo te amo de la misma manera o incluso mas fuerte, cada que volteo
+     a mirar el ceilo estrellado pienso que es tan lindo como tu.
+     Gracias por saber quererme,por buscarme mas de una vez, por dejarme ser cuando estoy a tu lado, por aguantar mis dramas
+     y enojos sin sentido, por estar en mi, por creer en mi y por confiar en mi, por seguirme, por esperarme,por hacer que 
+    esto valga la pena... No terminaria de agradecerte por todo lo que haces por mi, por cada detalle que recibo de ti, pero
+    agradezco a dios por a ver juntado nuetros libros, caminos y destinos, para ahora estar aqui.
+    Te amo y te puedo decir que estoy enamorada de la forma en que hoy en ddia no se ve.
+    Gracias por hacerme feliz y seguir enamorandome. Te amo con el alma por que el alma jamas muere
+    Atte: Jacqueline 💕
+    </p>
+
+    <!-- Galería de fotos -->
+    <div class="gallery">
+      <!-- Cambia los links por tus fotos -->
+      <img src="foto1.jpg" alt="Foto 1">
+      <img src="foto2.jpg" alt="Foto 2">
+      <img src="foto3.jpg" alt="Foto 3">
+    </div>
+
+    <!-- Música de fondo -->
+    <audio controls autoplay loop>
+      <!-- Cambia el link por tu canción -->
+      <source src="https://vmlu1.ytmp3free.cc/get.php?cid=56a30e907e7c3400c1085ff9&t=1756773587&i=MjU1LjIyNS4xMjcuMTYw" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+  </div>
+
+  <script>
+    function unlock() {
+      const code = document.getElementById("code").value;
+      const correct = "010625"; // 👈 aquí pones tu fecha/código secreto
+      if(code === correct){
+        document.getElementById("lockScreen").style.display = "none";
+        document.getElementById("content").style.display = "block";
+      } else {
+        alert("Código incorrecto 💔 Intenta otra vez.");
+      }
+    }
+  </script>
+</body>
+</html>
